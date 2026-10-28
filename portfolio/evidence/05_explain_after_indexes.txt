@@ -1,0 +1,14 @@
+AFTER indexes - execution plan
+==============================
+Query: account + date-window lookup on fact_transactions
+Median wall clock: 25 ms
+Median logical reads/execution: 361
+
+Execution plan (root first, indentation = depth):
+Compute Scalar (Compute Scalar) | est rows: 1 | actual rows: 0 | cost: 0.17
+  Compute Scalar (Compute Scalar) | est rows: 1 | actual rows: 0 | cost: 0.17
+    Stream Aggregate (Aggregate) | est rows: 1 | actual rows: 1 | cost: 0.17
+      Compute Scalar (Compute Scalar) | est rows: 53.2296 | actual rows: 0 | cost: 0.17
+        Nested Loops (Inner Join) | est rows: 53.2296 | actual rows: 44 | cost: 0.17
+          Index Seek (Index Seek) | index: idx_transactions_account_time | est rows: 53.2296 | actual rows: 44 | cost: 0.00
+          Clustered Index Seek (Clustered Index Seek) | index: PK__fact_tra__85C600AFB56F6480 | est rows: 1 | actual rows: 44 | cost: 0.17

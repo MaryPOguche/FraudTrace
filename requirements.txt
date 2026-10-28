@@ -1,0 +1,11 @@
+pandas
+numpy
+Faker==30.8.2
+pyodbc
+SQLAlchemy==2.0.36
+python-dotenv==1.0.1
+matplotlib
+seaborn==0.13.2
+jupyter==1.1.1
+pymupdf==1.28.2
+pytest

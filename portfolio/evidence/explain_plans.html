@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FraudTrace - Execution Plans</title>
+<style>
+body { font-family: 'Segoe UI', Arial, sans-serif; margin: 32px; color: #111827; }
+h1 { font-size: 20px; }
+h2 { font-size: 16px; margin-top: 28px; }
+p { font-size: 13px; color: #4b5563; }
+.node { border: 2px solid; background: #fff; border-radius: 6px; padding: 8px 12px;
+         margin-top: 6px; font-size: 13px; width: fit-content; }
+.node small { display: block; color: #6b7280; font-size: 11px; }
+.idx { color: #1e40af; font-size: 11px; }
+</style>
+</head>
+<body>
+<h1>FraudTrace - Account + date-window lookup execution plans</h1>
+<h2 style="color:#b91c1c">BEFORE indexes (six nonclustered indexes disabled)</h2><p>Median wall clock <b>262 ms</b> | median logical reads/execution <b>10,028</b></p><div class="node" style="margin-left:0px;border-color:#b91c1c"><b>Compute Scalar</b><small>Compute Scalar</small><small>est 1 | actual 0 | cost 9.39</small></div><div class="node" style="margin-left:28px;border-color:#b91c1c"><b>Compute Scalar</b><small>Compute Scalar</small><small>est 1 | actual 0 | cost 9.39</small></div><div class="node" style="margin-left:56px;border-color:#b91c1c"><b>Stream Aggregate</b><small>Aggregate</small><small>est 1 | actual 1 | cost 9.39</small></div><div class="node" style="margin-left:84px;border-color:#b91c1c"><b>Compute Scalar</b><small>Compute Scalar</small><small>est 53.1147 | actual 0 | cost 9.39</small></div><div class="node" style="margin-left:112px;border-color:#b91c1c"><b>Clustered Index Scan</b><small>Clustered Index Scan</small><br><span class="idx">PK__fact_tra__85C600AFB56F6480</span><small>est 53.1147 | actual 44 | cost 8.51</small></div>
+<h2 style="color:#15803d">AFTER indexes (rebuilt + statistics updated)</h2><p>Median wall clock <b>25 ms</b> | median logical reads/execution <b>361</b></p><div class="node" style="margin-left:0px;border-color:#15803d"><b>Compute Scalar</b><small>Compute Scalar</small><small>est 1 | actual 0 | cost 0.17</small></div><div class="node" style="margin-left:28px;border-color:#15803d"><b>Compute Scalar</b><small>Compute Scalar</small><small>est 1 | actual 0 | cost 0.17</small></div><div class="node" style="margin-left:56px;border-color:#15803d"><b>Stream Aggregate</b><small>Aggregate</small><small>est 1 | actual 1 | cost 0.17</small></div><div class="node" style="margin-left:84px;border-color:#15803d"><b>Compute Scalar</b><small>Compute Scalar</small><small>est 53.2296 | actual 0 | cost 0.17</small></div><div class="node" style="margin-left:112px;border-color:#15803d"><b>Nested Loops</b><small>Inner Join</small><small>est 53.2296 | actual 44 | cost 0.17</small></div><div class="node" style="margin-left:140px;border-color:#15803d"><b>Index Seek</b><small>Index Seek</small><br><span class="idx">idx_transactions_account_time</span><small>est 53.2296 | actual 44 | cost 0.00</small></div><div class="node" style="margin-left:140px;border-color:#15803d"><b>Clustered Index Seek</b><small>Clustered Index Seek</small><br><span class="idx">PK__fact_tra__85C600AFB56F6480</span><small>est 1 | actual 44 | cost 0.17</small></div>
+</body>
+</html>

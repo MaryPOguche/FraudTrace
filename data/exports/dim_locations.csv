@@ -1,0 +1,501 @@
+﻿location_id,city,country,region,timezone
+1,Lagos,Nigeria,West Africa,Africa/Lagos
+2,Enugu,Nigeria,West Africa,Africa/Lagos
+3,Kaduna,Nigeria,West Africa,Africa/Lagos
+4,Port Harcourt,Nigeria,West Africa,Africa/Lagos
+5,Port Harcourt,Nigeria,West Africa,Africa/Lagos
+6,Abeokuta,Nigeria,West Africa,Africa/Lagos
+7,Lagos,Nigeria,West Africa,Africa/Lagos
+8,Kaduna,Nigeria,West Africa,Africa/Lagos
+9,Kano,Nigeria,West Africa,Africa/Lagos
+10,Lagos,Nigeria,West Africa,Africa/Lagos
+11,Benin City,Nigeria,West Africa,Africa/Lagos
+12,Jos,Nigeria,West Africa,Africa/Lagos
+13,Enugu,Nigeria,West Africa,Africa/Lagos
+14,Enugu,Nigeria,West Africa,Africa/Lagos
+15,Enugu,Nigeria,West Africa,Africa/Lagos
+16,Enugu,Nigeria,West Africa,Africa/Lagos
+17,Benin City,Nigeria,West Africa,Africa/Lagos
+18,Abuja,Nigeria,West Africa,Africa/Lagos
+19,Abeokuta,Nigeria,West Africa,Africa/Lagos
+20,Port Harcourt,Nigeria,West Africa,Africa/Lagos
+21,Benin City,Nigeria,West Africa,Africa/Lagos
+22,Ibadan,Nigeria,West Africa,Africa/Lagos
+23,Abuja,Nigeria,West Africa,Africa/Lagos
+24,Jos,Nigeria,West Africa,Africa/Lagos
+25,Enugu,Nigeria,West Africa,Africa/Lagos
+26,Kaduna,Nigeria,West Africa,Africa/Lagos
+27,Port Harcourt,Nigeria,West Africa,Africa/Lagos
+28,Abeokuta,Nigeria,West Africa,Africa/Lagos
+29,Benin City,Nigeria,West Africa,Africa/Lagos
+30,Port Harcourt,Nigeria,West Africa,Africa/Lagos
+31,Port Harcourt,Nigeria,West Africa,Africa/Lagos
+32,Kano,Nigeria,West Africa,Africa/Lagos
+33,Lagos,Nigeria,West Africa,Africa/Lagos
+34,Benin City,Nigeria,West Africa,Africa/Lagos
+35,Abeokuta,Nigeria,West Africa,Africa/Lagos
+36,Lagos,Nigeria,West Africa,Africa/Lagos
+37,Abeokuta,Nigeria,West Africa,Africa/Lagos
+38,Abeokuta,Nigeria,West Africa,Africa/Lagos
+39,Kano,Nigeria,West Africa,Africa/Lagos
+40,Kaduna,Nigeria,West Africa,Africa/Lagos
+41,Abuja,Nigeria,West Africa,Africa/Lagos
+42,Enugu,Nigeria,West Africa,Africa/Lagos
+43,Enugu,Nigeria,West Africa,Africa/Lagos
+44,Ibadan,Nigeria,West Africa,Africa/Lagos
+45,Lagos,Nigeria,West Africa,Africa/Lagos
+46,Jos,Nigeria,West Africa,Africa/Lagos
+47,Port Harcourt,Nigeria,West Africa,Africa/Lagos
+48,Abeokuta,Nigeria,West Africa,Africa/Lagos
+49,Kaduna,Nigeria,West Africa,Africa/Lagos
+50,Enugu,Nigeria,West Africa,Africa/Lagos
+51,Enugu,Nigeria,West Africa,Africa/Lagos
+52,Abuja,Nigeria,West Africa,Africa/Lagos
+53,Ibadan,Nigeria,West Africa,Africa/Lagos
+54,Port Harcourt,Nigeria,West Africa,Africa/Lagos
+55,Port Harcourt,Nigeria,West Africa,Africa/Lagos
+56,Lagos,Nigeria,West Africa,Africa/Lagos
+57,Benin City,Nigeria,West Africa,Africa/Lagos
+58,Abuja,Nigeria,West Africa,Africa/Lagos
+59,Enugu,Nigeria,West Africa,Africa/Lagos
+60,Kaduna,Nigeria,West Africa,Africa/Lagos
+61,Jos,Nigeria,West Africa,Africa/Lagos
+62,Enugu,Nigeria,West Africa,Africa/Lagos
+63,Ibadan,Nigeria,West Africa,Africa/Lagos
+64,Jos,Nigeria,West Africa,Africa/Lagos
+65,Port Harcourt,Nigeria,West Africa,Africa/Lagos
+66,Ibadan,Nigeria,West Africa,Africa/Lagos
+67,Jos,Nigeria,West Africa,Africa/Lagos
+68,Ibadan,Nigeria,West Africa,Africa/Lagos
+69,Lagos,Nigeria,West Africa,Africa/Lagos
+70,Port Harcourt,Nigeria,West Africa,Africa/Lagos
+71,Enugu,Nigeria,West Africa,Africa/Lagos
+72,Abuja,Nigeria,West Africa,Africa/Lagos
+73,Port Harcourt,Nigeria,West Africa,Africa/Lagos
+74,Abuja,Nigeria,West Africa,Africa/Lagos
+75,Kaduna,Nigeria,West Africa,Africa/Lagos
+76,Port Harcourt,Nigeria,West Africa,Africa/Lagos
+77,Ibadan,Nigeria,West Africa,Africa/Lagos
+78,Kano,Nigeria,West Africa,Africa/Lagos
+79,Benin City,Nigeria,West Africa,Africa/Lagos
+80,Kaduna,Nigeria,West Africa,Africa/Lagos
+81,Jos,Nigeria,West Africa,Africa/Lagos
+82,Port Harcourt,Nigeria,West Africa,Africa/Lagos
+83,Abuja,Nigeria,West Africa,Africa/Lagos
+84,Abeokuta,Nigeria,West Africa,Africa/Lagos
+85,Kaduna,Nigeria,West Africa,Africa/Lagos
+86,Enugu,Nigeria,West Africa,Africa/Lagos
+87,Lagos,Nigeria,West Africa,Africa/Lagos
+88,Ibadan,Nigeria,West Africa,Africa/Lagos
+89,Enugu,Nigeria,West Africa,Africa/Lagos
+90,Abeokuta,Nigeria,West Africa,Africa/Lagos
+91,Port Elizabeth,South Africa,Southern Africa,Africa/Johannesburg
+92,Nelspruit,South Africa,Southern Africa,Africa/Johannesburg
+93,Nelspruit,South Africa,Southern Africa,Africa/Johannesburg
+94,Pretoria,South Africa,Southern Africa,Africa/Johannesburg
+95,Nelspruit,South Africa,Southern Africa,Africa/Johannesburg
+96,Durban,South Africa,Southern Africa,Africa/Johannesburg
+97,Durban,South Africa,Southern Africa,Africa/Johannesburg
+98,East London,South Africa,Southern Africa,Africa/Johannesburg
+99,East London,South Africa,Southern Africa,Africa/Johannesburg
+100,Cape Town,South Africa,Southern Africa,Africa/Johannesburg
+101,Nelspruit,South Africa,Southern Africa,Africa/Johannesburg
+102,Cape Town,South Africa,Southern Africa,Africa/Johannesburg
+103,Nelspruit,South Africa,Southern Africa,Africa/Johannesburg
+104,Johannesburg,South Africa,Southern Africa,Africa/Johannesburg
+105,Polokwane,South Africa,Southern Africa,Africa/Johannesburg
+106,Polokwane,South Africa,Southern Africa,Africa/Johannesburg
+107,Polokwane,South Africa,Southern Africa,Africa/Johannesburg
+108,East London,South Africa,Southern Africa,Africa/Johannesburg
+109,Port Elizabeth,South Africa,Southern Africa,Africa/Johannesburg
+110,Polokwane,South Africa,Southern Africa,Africa/Johannesburg
+111,Durban,South Africa,Southern Africa,Africa/Johannesburg
+112,Polokwane,South Africa,Southern Africa,Africa/Johannesburg
+113,Bloemfontein,South Africa,Southern Africa,Africa/Johannesburg
+114,Port Elizabeth,South Africa,Southern Africa,Africa/Johannesburg
+115,Bloemfontein,South Africa,Southern Africa,Africa/Johannesburg
+116,Bloemfontein,South Africa,Southern Africa,Africa/Johannesburg
+117,Johannesburg,South Africa,Southern Africa,Africa/Johannesburg
+118,Cape Town,South Africa,Southern Africa,Africa/Johannesburg
+119,Durban,South Africa,Southern Africa,Africa/Johannesburg
+120,Cape Town,South Africa,Southern Africa,Africa/Johannesburg
+121,Port Elizabeth,South Africa,Southern Africa,Africa/Johannesburg
+122,East London,South Africa,Southern Africa,Africa/Johannesburg
+123,East London,South Africa,Southern Africa,Africa/Johannesburg
+124,Port Elizabeth,South Africa,Southern Africa,Africa/Johannesburg
+125,Nelspruit,South Africa,Southern Africa,Africa/Johannesburg
+126,Bloemfontein,South Africa,Southern Africa,Africa/Johannesburg
+127,Johannesburg,South Africa,Southern Africa,Africa/Johannesburg
+128,Polokwane,South Africa,Southern Africa,Africa/Johannesburg
+129,Bloemfontein,South Africa,Southern Africa,Africa/Johannesburg
+130,East London,South Africa,Southern Africa,Africa/Johannesburg
+131,Bloemfontein,South Africa,Southern Africa,Africa/Johannesburg
+132,Bloemfontein,South Africa,Southern Africa,Africa/Johannesburg
+133,Johannesburg,South Africa,Southern Africa,Africa/Johannesburg
+134,Bloemfontein,South Africa,Southern Africa,Africa/Johannesburg
+135,Polokwane,South Africa,Southern Africa,Africa/Johannesburg
+136,Pretoria,South Africa,Southern Africa,Africa/Johannesburg
+137,East London,South Africa,Southern Africa,Africa/Johannesburg
+138,Johannesburg,South Africa,Southern Africa,Africa/Johannesburg
+139,Pretoria,South Africa,Southern Africa,Africa/Johannesburg
+140,Port Elizabeth,South Africa,Southern Africa,Africa/Johannesburg
+141,Kimberley,South Africa,Southern Africa,Africa/Johannesburg
+142,Durban,South Africa,Southern Africa,Africa/Johannesburg
+143,Durban,South Africa,Southern Africa,Africa/Johannesburg
+144,Port Elizabeth,South Africa,Southern Africa,Africa/Johannesburg
+145,Kimberley,South Africa,Southern Africa,Africa/Johannesburg
+146,Nelspruit,South Africa,Southern Africa,Africa/Johannesburg
+147,Johannesburg,South Africa,Southern Africa,Africa/Johannesburg
+148,Durban,South Africa,Southern Africa,Africa/Johannesburg
+149,Nelspruit,South Africa,Southern Africa,Africa/Johannesburg
+150,Johannesburg,South Africa,Southern Africa,Africa/Johannesburg
+151,Nelspruit,South Africa,Southern Africa,Africa/Johannesburg
+152,Durban,South Africa,Southern Africa,Africa/Johannesburg
+153,Kimberley,South Africa,Southern Africa,Africa/Johannesburg
+154,Durban,South Africa,Southern Africa,Africa/Johannesburg
+155,Port Elizabeth,South Africa,Southern Africa,Africa/Johannesburg
+156,East London,South Africa,Southern Africa,Africa/Johannesburg
+157,Cape Town,South Africa,Southern Africa,Africa/Johannesburg
+158,Bloemfontein,South Africa,Southern Africa,Africa/Johannesburg
+159,Bloemfontein,South Africa,Southern Africa,Africa/Johannesburg
+160,Polokwane,South Africa,Southern Africa,Africa/Johannesburg
+161,Kimberley,South Africa,Southern Africa,Africa/Johannesburg
+162,East London,South Africa,Southern Africa,Africa/Johannesburg
+163,Port Elizabeth,South Africa,Southern Africa,Africa/Johannesburg
+164,Port Elizabeth,South Africa,Southern Africa,Africa/Johannesburg
+165,Port Elizabeth,South Africa,Southern Africa,Africa/Johannesburg
+166,Nelspruit,South Africa,Southern Africa,Africa/Johannesburg
+167,Pretoria,South Africa,Southern Africa,Africa/Johannesburg
+168,Cape Town,South Africa,Southern Africa,Africa/Johannesburg
+169,Pretoria,South Africa,Southern Africa,Africa/Johannesburg
+170,Johannesburg,South Africa,Southern Africa,Africa/Johannesburg
+171,Mombasa,Kenya,East Africa,Africa/Nairobi
+172,Nairobi,Kenya,East Africa,Africa/Nairobi
+173,Kitale,Kenya,East Africa,Africa/Nairobi
+174,Kitale,Kenya,East Africa,Africa/Nairobi
+175,Malindi,Kenya,East Africa,Africa/Nairobi
+176,Eldoret,Kenya,East Africa,Africa/Nairobi
+177,Kitale,Kenya,East Africa,Africa/Nairobi
+178,Mombasa,Kenya,East Africa,Africa/Nairobi
+179,Machakos,Kenya,East Africa,Africa/Nairobi
+180,Thika,Kenya,East Africa,Africa/Nairobi
+181,Machakos,Kenya,East Africa,Africa/Nairobi
+182,Mombasa,Kenya,East Africa,Africa/Nairobi
+183,Eldoret,Kenya,East Africa,Africa/Nairobi
+184,Malindi,Kenya,East Africa,Africa/Nairobi
+185,Eldoret,Kenya,East Africa,Africa/Nairobi
+186,Eldoret,Kenya,East Africa,Africa/Nairobi
+187,Mombasa,Kenya,East Africa,Africa/Nairobi
+188,Nakuru,Kenya,East Africa,Africa/Nairobi
+189,Kisumu,Kenya,East Africa,Africa/Nairobi
+190,Nakuru,Kenya,East Africa,Africa/Nairobi
+191,Malindi,Kenya,East Africa,Africa/Nairobi
+192,Malindi,Kenya,East Africa,Africa/Nairobi
+193,Malindi,Kenya,East Africa,Africa/Nairobi
+194,Nakuru,Kenya,East Africa,Africa/Nairobi
+195,Machakos,Kenya,East Africa,Africa/Nairobi
+196,Nairobi,Kenya,East Africa,Africa/Nairobi
+197,Nakuru,Kenya,East Africa,Africa/Nairobi
+198,Mombasa,Kenya,East Africa,Africa/Nairobi
+199,Nakuru,Kenya,East Africa,Africa/Nairobi
+200,Machakos,Kenya,East Africa,Africa/Nairobi
+201,Nakuru,Kenya,East Africa,Africa/Nairobi
+202,Machakos,Kenya,East Africa,Africa/Nairobi
+203,Eldoret,Kenya,East Africa,Africa/Nairobi
+204,Malindi,Kenya,East Africa,Africa/Nairobi
+205,Eldoret,Kenya,East Africa,Africa/Nairobi
+206,Kisumu,Kenya,East Africa,Africa/Nairobi
+207,Kitale,Kenya,East Africa,Africa/Nairobi
+208,Machakos,Kenya,East Africa,Africa/Nairobi
+209,Kisumu,Kenya,East Africa,Africa/Nairobi
+210,Kitale,Kenya,East Africa,Africa/Nairobi
+211,Kisumu,Kenya,East Africa,Africa/Nairobi
+212,Kitale,Kenya,East Africa,Africa/Nairobi
+213,Kitale,Kenya,East Africa,Africa/Nairobi
+214,Eldoret,Kenya,East Africa,Africa/Nairobi
+215,Kitale,Kenya,East Africa,Africa/Nairobi
+216,Kisumu,Kenya,East Africa,Africa/Nairobi
+217,Nairobi,Kenya,East Africa,Africa/Nairobi
+218,Nairobi,Kenya,East Africa,Africa/Nairobi
+219,Eldoret,Kenya,East Africa,Africa/Nairobi
+220,Machakos,Kenya,East Africa,Africa/Nairobi
+221,Mombasa,Kenya,East Africa,Africa/Nairobi
+222,Eldoret,Kenya,East Africa,Africa/Nairobi
+223,Kitale,Kenya,East Africa,Africa/Nairobi
+224,Kisumu,Kenya,East Africa,Africa/Nairobi
+225,Kitale,Kenya,East Africa,Africa/Nairobi
+226,Nakuru,Kenya,East Africa,Africa/Nairobi
+227,Nyeri,Kenya,East Africa,Africa/Nairobi
+228,Thika,Kenya,East Africa,Africa/Nairobi
+229,Thika,Kenya,East Africa,Africa/Nairobi
+230,Mombasa,Kenya,East Africa,Africa/Nairobi
+231,Eldoret,Kenya,East Africa,Africa/Nairobi
+232,Nyeri,Kenya,East Africa,Africa/Nairobi
+233,Nairobi,Kenya,East Africa,Africa/Nairobi
+234,Kitale,Kenya,East Africa,Africa/Nairobi
+235,Eldoret,Kenya,East Africa,Africa/Nairobi
+236,Kitale,Kenya,East Africa,Africa/Nairobi
+237,Malindi,Kenya,East Africa,Africa/Nairobi
+238,Eldoret,Kenya,East Africa,Africa/Nairobi
+239,Nakuru,Kenya,East Africa,Africa/Nairobi
+240,Malindi,Kenya,East Africa,Africa/Nairobi
+241,Mombasa,Kenya,East Africa,Africa/Nairobi
+242,Thika,Kenya,East Africa,Africa/Nairobi
+243,Nairobi,Kenya,East Africa,Africa/Nairobi
+244,Malindi,Kenya,East Africa,Africa/Nairobi
+245,Malindi,Kenya,East Africa,Africa/Nairobi
+246,Cairo,Egypt,North Africa,Africa/Cairo
+247,Hurghada,Egypt,North Africa,Africa/Cairo
+248,Aswan,Egypt,North Africa,Africa/Cairo
+249,Hurghada,Egypt,North Africa,Africa/Cairo
+250,Cairo,Egypt,North Africa,Africa/Cairo
+251,Alexandria,Egypt,North Africa,Africa/Cairo
+252,Aswan,Egypt,North Africa,Africa/Cairo
+253,Alexandria,Egypt,North Africa,Africa/Cairo
+254,Luxor,Egypt,North Africa,Africa/Cairo
+255,Tanta,Egypt,North Africa,Africa/Cairo
+256,Alexandria,Egypt,North Africa,Africa/Cairo
+257,Tanta,Egypt,North Africa,Africa/Cairo
+258,Alexandria,Egypt,North Africa,Africa/Cairo
+259,Alexandria,Egypt,North Africa,Africa/Cairo
+260,Mansoura,Egypt,North Africa,Africa/Cairo
+261,Hurghada,Egypt,North Africa,Africa/Cairo
+262,Alexandria,Egypt,North Africa,Africa/Cairo
+263,Giza,Egypt,North Africa,Africa/Cairo
+264,Suez,Egypt,North Africa,Africa/Cairo
+265,Suez,Egypt,North Africa,Africa/Cairo
+266,Mansoura,Egypt,North Africa,Africa/Cairo
+267,Aswan,Egypt,North Africa,Africa/Cairo
+268,Luxor,Egypt,North Africa,Africa/Cairo
+269,Tanta,Egypt,North Africa,Africa/Cairo
+270,Mansoura,Egypt,North Africa,Africa/Cairo
+271,Giza,Egypt,North Africa,Africa/Cairo
+272,Cairo,Egypt,North Africa,Africa/Cairo
+273,Alexandria,Egypt,North Africa,Africa/Cairo
+274,Suez,Egypt,North Africa,Africa/Cairo
+275,Aswan,Egypt,North Africa,Africa/Cairo
+276,Aswan,Egypt,North Africa,Africa/Cairo
+277,Aswan,Egypt,North Africa,Africa/Cairo
+278,Hurghada,Egypt,North Africa,Africa/Cairo
+279,Cairo,Egypt,North Africa,Africa/Cairo
+280,Cairo,Egypt,North Africa,Africa/Cairo
+281,Giza,Egypt,North Africa,Africa/Cairo
+282,Aswan,Egypt,North Africa,Africa/Cairo
+283,Tanta,Egypt,North Africa,Africa/Cairo
+284,Aswan,Egypt,North Africa,Africa/Cairo
+285,Aswan,Egypt,North Africa,Africa/Cairo
+286,Suez,Egypt,North Africa,Africa/Cairo
+287,Alexandria,Egypt,North Africa,Africa/Cairo
+288,Mansoura,Egypt,North Africa,Africa/Cairo
+289,Mansoura,Egypt,North Africa,Africa/Cairo
+290,Aswan,Egypt,North Africa,Africa/Cairo
+291,Port Said,Egypt,North Africa,Africa/Cairo
+292,Giza,Egypt,North Africa,Africa/Cairo
+293,Suez,Egypt,North Africa,Africa/Cairo
+294,Luxor,Egypt,North Africa,Africa/Cairo
+295,Mansoura,Egypt,North Africa,Africa/Cairo
+296,Mansoura,Egypt,North Africa,Africa/Cairo
+297,Port Said,Egypt,North Africa,Africa/Cairo
+298,Aswan,Egypt,North Africa,Africa/Cairo
+299,Giza,Egypt,North Africa,Africa/Cairo
+300,Cairo,Egypt,North Africa,Africa/Cairo
+301,Luxor,Egypt,North Africa,Africa/Cairo
+302,Port Said,Egypt,North Africa,Africa/Cairo
+303,Cairo,Egypt,North Africa,Africa/Cairo
+304,Port Said,Egypt,North Africa,Africa/Cairo
+305,Mansoura,Egypt,North Africa,Africa/Cairo
+306,Alexandria,Egypt,North Africa,Africa/Cairo
+307,Luxor,Egypt,North Africa,Africa/Cairo
+308,Mansoura,Egypt,North Africa,Africa/Cairo
+309,Luxor,Egypt,North Africa,Africa/Cairo
+310,Alexandria,Egypt,North Africa,Africa/Cairo
+311,Tanta,Egypt,North Africa,Africa/Cairo
+312,Tanta,Egypt,North Africa,Africa/Cairo
+313,Alexandria,Egypt,North Africa,Africa/Cairo
+314,Giza,Egypt,North Africa,Africa/Cairo
+315,Giza,Egypt,North Africa,Africa/Cairo
+316,Ho,Ghana,West Africa,Africa/Accra
+317,Sunyani,Ghana,West Africa,Africa/Accra
+318,Sunyani,Ghana,West Africa,Africa/Accra
+319,Wa,Ghana,West Africa,Africa/Accra
+320,Sunyani,Ghana,West Africa,Africa/Accra
+321,Takoradi,Ghana,West Africa,Africa/Accra
+322,Kumasi,Ghana,West Africa,Africa/Accra
+323,Ho,Ghana,West Africa,Africa/Accra
+324,Wa,Ghana,West Africa,Africa/Accra
+325,Wa,Ghana,West Africa,Africa/Accra
+326,Tamale,Ghana,West Africa,Africa/Accra
+327,Tamale,Ghana,West Africa,Africa/Accra
+328,Accra,Ghana,West Africa,Africa/Accra
+329,Kumasi,Ghana,West Africa,Africa/Accra
+330,Tema,Ghana,West Africa,Africa/Accra
+331,Tema,Ghana,West Africa,Africa/Accra
+332,Takoradi,Ghana,West Africa,Africa/Accra
+333,Takoradi,Ghana,West Africa,Africa/Accra
+334,Koforidua,Ghana,West Africa,Africa/Accra
+335,Cape Coast,Ghana,West Africa,Africa/Accra
+336,Koforidua,Ghana,West Africa,Africa/Accra
+337,Wa,Ghana,West Africa,Africa/Accra
+338,Takoradi,Ghana,West Africa,Africa/Accra
+339,Tamale,Ghana,West Africa,Africa/Accra
+340,Wa,Ghana,West Africa,Africa/Accra
+341,Ho,Ghana,West Africa,Africa/Accra
+342,Tamale,Ghana,West Africa,Africa/Accra
+343,Ho,Ghana,West Africa,Africa/Accra
+344,Tema,Ghana,West Africa,Africa/Accra
+345,Wa,Ghana,West Africa,Africa/Accra
+346,Tamale,Ghana,West Africa,Africa/Accra
+347,Wa,Ghana,West Africa,Africa/Accra
+348,Wa,Ghana,West Africa,Africa/Accra
+349,Kumasi,Ghana,West Africa,Africa/Accra
+350,Kumasi,Ghana,West Africa,Africa/Accra
+351,Tema,Ghana,West Africa,Africa/Accra
+352,Accra,Ghana,West Africa,Africa/Accra
+353,Tamale,Ghana,West Africa,Africa/Accra
+354,Cape Coast,Ghana,West Africa,Africa/Accra
+355,Wa,Ghana,West Africa,Africa/Accra
+356,Wa,Ghana,West Africa,Africa/Accra
+357,Kumasi,Ghana,West Africa,Africa/Accra
+358,Koforidua,Ghana,West Africa,Africa/Accra
+359,Accra,Ghana,West Africa,Africa/Accra
+360,Sunyani,Ghana,West Africa,Africa/Accra
+361,Koforidua,Ghana,West Africa,Africa/Accra
+362,Koforidua,Ghana,West Africa,Africa/Accra
+363,Tamale,Ghana,West Africa,Africa/Accra
+364,Koforidua,Ghana,West Africa,Africa/Accra
+365,Kumasi,Ghana,West Africa,Africa/Accra
+366,Tema,Ghana,West Africa,Africa/Accra
+367,Cape Coast,Ghana,West Africa,Africa/Accra
+368,Takoradi,Ghana,West Africa,Africa/Accra
+369,Accra,Ghana,West Africa,Africa/Accra
+370,Sunyani,Ghana,West Africa,Africa/Accra
+371,Takoradi,Ghana,West Africa,Africa/Accra
+372,Ho,Ghana,West Africa,Africa/Accra
+373,Cape Coast,Ghana,West Africa,Africa/Accra
+374,Takoradi,Ghana,West Africa,Africa/Accra
+375,Koforidua,Ghana,West Africa,Africa/Accra
+376,Dar es Salaam,Tanzania,East Africa,Africa/Dar_es_Salaam
+377,Tanga,Tanzania,East Africa,Africa/Dar_es_Salaam
+378,Tanga,Tanzania,East Africa,Africa/Dar_es_Salaam
+379,Mwanza,Tanzania,East Africa,Africa/Dar_es_Salaam
+380,Arusha,Tanzania,East Africa,Africa/Dar_es_Salaam
+381,Dar es Salaam,Tanzania,East Africa,Africa/Dar_es_Salaam
+382,Tabora,Tanzania,East Africa,Africa/Dar_es_Salaam
+383,Tabora,Tanzania,East Africa,Africa/Dar_es_Salaam
+384,Arusha,Tanzania,East Africa,Africa/Dar_es_Salaam
+385,Dar es Salaam,Tanzania,East Africa,Africa/Dar_es_Salaam
+386,Dodoma,Tanzania,East Africa,Africa/Dar_es_Salaam
+387,Dar es Salaam,Tanzania,East Africa,Africa/Dar_es_Salaam
+388,Moshi,Tanzania,East Africa,Africa/Dar_es_Salaam
+389,Moshi,Tanzania,East Africa,Africa/Dar_es_Salaam
+390,Dodoma,Tanzania,East Africa,Africa/Dar_es_Salaam
+391,Tanga,Tanzania,East Africa,Africa/Dar_es_Salaam
+392,Dodoma,Tanzania,East Africa,Africa/Dar_es_Salaam
+393,Mwanza,Tanzania,East Africa,Africa/Dar_es_Salaam
+394,Mbeya,Tanzania,East Africa,Africa/Dar_es_Salaam
+395,Tanga,Tanzania,East Africa,Africa/Dar_es_Salaam
+396,Moshi,Tanzania,East Africa,Africa/Dar_es_Salaam
+397,Dar es Salaam,Tanzania,East Africa,Africa/Dar_es_Salaam
+398,Dodoma,Tanzania,East Africa,Africa/Dar_es_Salaam
+399,Arusha,Tanzania,East Africa,Africa/Dar_es_Salaam
+400,Mwanza,Tanzania,East Africa,Africa/Dar_es_Salaam
+401,Tabora,Tanzania,East Africa,Africa/Dar_es_Salaam
+402,Tanga,Tanzania,East Africa,Africa/Dar_es_Salaam
+403,Mwanza,Tanzania,East Africa,Africa/Dar_es_Salaam
+404,Tabora,Tanzania,East Africa,Africa/Dar_es_Salaam
+405,Zanzibar,Tanzania,East Africa,Africa/Dar_es_Salaam
+406,Mbeya,Tanzania,East Africa,Africa/Dar_es_Salaam
+407,Zanzibar,Tanzania,East Africa,Africa/Dar_es_Salaam
+408,Dodoma,Tanzania,East Africa,Africa/Dar_es_Salaam
+409,Tabora,Tanzania,East Africa,Africa/Dar_es_Salaam
+410,Dar es Salaam,Tanzania,East Africa,Africa/Dar_es_Salaam
+411,Dodoma,Tanzania,East Africa,Africa/Dar_es_Salaam
+412,Arusha,Tanzania,East Africa,Africa/Dar_es_Salaam
+413,Arusha,Tanzania,East Africa,Africa/Dar_es_Salaam
+414,Dodoma,Tanzania,East Africa,Africa/Dar_es_Salaam
+415,Dar es Salaam,Tanzania,East Africa,Africa/Dar_es_Salaam
+416,Morogoro,Tanzania,East Africa,Africa/Dar_es_Salaam
+417,Tabora,Tanzania,East Africa,Africa/Dar_es_Salaam
+418,Dodoma,Tanzania,East Africa,Africa/Dar_es_Salaam
+419,Arusha,Tanzania,East Africa,Africa/Dar_es_Salaam
+420,Mbeya,Tanzania,East Africa,Africa/Dar_es_Salaam
+421,Tabora,Tanzania,East Africa,Africa/Dar_es_Salaam
+422,Morogoro,Tanzania,East Africa,Africa/Dar_es_Salaam
+423,Tanga,Tanzania,East Africa,Africa/Dar_es_Salaam
+424,Mbeya,Tanzania,East Africa,Africa/Dar_es_Salaam
+425,Zanzibar,Tanzania,East Africa,Africa/Dar_es_Salaam
+426,Dodoma,Tanzania,East Africa,Africa/Dar_es_Salaam
+427,Moshi,Tanzania,East Africa,Africa/Dar_es_Salaam
+428,Moshi,Tanzania,East Africa,Africa/Dar_es_Salaam
+429,Dar es Salaam,Tanzania,East Africa,Africa/Dar_es_Salaam
+430,Tanga,Tanzania,East Africa,Africa/Dar_es_Salaam
+431,Kampala,Uganda,East Africa,Africa/Kampala
+432,Masaka,Uganda,East Africa,Africa/Kampala
+433,Fort Portal,Uganda,East Africa,Africa/Kampala
+434,Entebbe,Uganda,East Africa,Africa/Kampala
+435,Mbarara,Uganda,East Africa,Africa/Kampala
+436,Entebbe,Uganda,East Africa,Africa/Kampala
+437,Mbale,Uganda,East Africa,Africa/Kampala
+438,Soroti,Uganda,East Africa,Africa/Kampala
+439,Kampala,Uganda,East Africa,Africa/Kampala
+440,Gulu,Uganda,East Africa,Africa/Kampala
+441,Soroti,Uganda,East Africa,Africa/Kampala
+442,Gulu,Uganda,East Africa,Africa/Kampala
+443,Entebbe,Uganda,East Africa,Africa/Kampala
+444,Mbarara,Uganda,East Africa,Africa/Kampala
+445,Mbale,Uganda,East Africa,Africa/Kampala
+446,Lira,Uganda,East Africa,Africa/Kampala
+447,Gulu,Uganda,East Africa,Africa/Kampala
+448,Soroti,Uganda,East Africa,Africa/Kampala
+449,Mbale,Uganda,East Africa,Africa/Kampala
+450,Jinja,Uganda,East Africa,Africa/Kampala
+451,Soroti,Uganda,East Africa,Africa/Kampala
+452,Soroti,Uganda,East Africa,Africa/Kampala
+453,Mbarara,Uganda,East Africa,Africa/Kampala
+454,Kampala,Uganda,East Africa,Africa/Kampala
+455,Mbale,Uganda,East Africa,Africa/Kampala
+456,Mbale,Uganda,East Africa,Africa/Kampala
+457,Entebbe,Uganda,East Africa,Africa/Kampala
+458,Lira,Uganda,East Africa,Africa/Kampala
+459,Fort Portal,Uganda,East Africa,Africa/Kampala
+460,Entebbe,Uganda,East Africa,Africa/Kampala
+461,Masaka,Uganda,East Africa,Africa/Kampala
+462,Entebbe,Uganda,East Africa,Africa/Kampala
+463,Masaka,Uganda,East Africa,Africa/Kampala
+464,Mbarara,Uganda,East Africa,Africa/Kampala
+465,Kampala,Uganda,East Africa,Africa/Kampala
+466,Soroti,Uganda,East Africa,Africa/Kampala
+467,Entebbe,Uganda,East Africa,Africa/Kampala
+468,Mbale,Uganda,East Africa,Africa/Kampala
+469,Entebbe,Uganda,East Africa,Africa/Kampala
+470,Soroti,Uganda,East Africa,Africa/Kampala
+471,Masaka,Uganda,East Africa,Africa/Kampala
+472,Fort Portal,Uganda,East Africa,Africa/Kampala
+473,Mbarara,Uganda,East Africa,Africa/Kampala
+474,Mbarara,Uganda,East Africa,Africa/Kampala
+475,Lira,Uganda,East Africa,Africa/Kampala
+476,Kibungo,Rwanda,East Africa,Africa/Kigali
+477,Nyamata,Rwanda,East Africa,Africa/Kigali
+478,Kigali,Rwanda,East Africa,Africa/Kigali
+479,Cyangugu,Rwanda,East Africa,Africa/Kigali
+480,Butare,Rwanda,East Africa,Africa/Kigali
+481,Gitarama,Rwanda,East Africa,Africa/Kigali
+482,Nyamata,Rwanda,East Africa,Africa/Kigali
+483,Gitarama,Rwanda,East Africa,Africa/Kigali
+484,Kibungo,Rwanda,East Africa,Africa/Kigali
+485,Gisenyi,Rwanda,East Africa,Africa/Kigali
+486,Gitarama,Rwanda,East Africa,Africa/Kigali
+487,Ruhengeri,Rwanda,East Africa,Africa/Kigali
+488,Byumba,Rwanda,East Africa,Africa/Kigali
+489,Kibungo,Rwanda,East Africa,Africa/Kigali
+490,Cyangugu,Rwanda,East Africa,Africa/Kigali
+491,Rwamagana,Rwanda,East Africa,Africa/Kigali
+492,Nyamata,Rwanda,East Africa,Africa/Kigali
+493,Kibungo,Rwanda,East Africa,Africa/Kigali
+494,Cyangugu,Rwanda,East Africa,Africa/Kigali
+495,Gitarama,Rwanda,East Africa,Africa/Kigali
+496,Gisenyi,Rwanda,East Africa,Africa/Kigali
+497,Butare,Rwanda,East Africa,Africa/Kigali
+498,Ruhengeri,Rwanda,East Africa,Africa/Kigali
+499,Rwamagana,Rwanda,East Africa,Africa/Kigali
+500,Gisenyi,Rwanda,East Africa,Africa/Kigali

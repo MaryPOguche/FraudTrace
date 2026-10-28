@@ -1,0 +1,22 @@
+.venv/
+venv/
+__pycache__/
+.env
+data/raw/
+data/charts/
+data/reports/
+*.pbix
+*.pbix.bak
+*.pbix.bak-*
+.ipynb_checkpoints/
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# Large generated artifacts (too big for GitHub / regenerable)
+data/exports/transactions_full.csv
+data/exports/*.zip
+
+# Editor/local settings
+.vscode/

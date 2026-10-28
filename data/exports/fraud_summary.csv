@@ -1,0 +1,2 @@
+﻿total_transactions,fraud_count,fraud_rate_pct,total_amount,fraud_amount,avg_transaction_amount,unique_customers,unique_accounts
+1000000,29907,2.99,979802233.63,290251366.81,979.8,9976,14935
