@@ -153,7 +153,8 @@ jupyter notebook notebooks/eda_fraudtrace.ipynb
 ```
 
 ### 10. Power BI dashboard
-The built report is `dashboard/FraudTrace.pbix` (5 pages, git-ignored). To
+The built report is `dashboard/FraudTrace.pbix` (5 pages, git-ignored); a
+downloadable copy is linked under [Power BI Dashboard](#power-bi-dashboard). To
 rebuild it, import the CSV files from `data/exports/` (or connect directly to
 the `vw_*` views) and follow `dashboard/README.md` / `dashboard/BUILD_CHECKLIST.md`.
 
@@ -221,6 +222,12 @@ The generator injects 6 fraud patterns:
 - Single database instance (not distributed)
 - The built Power BI report (`dashboard/FraudTrace.pbix`) is git-ignored, so it
   is rebuilt manually in Power BI Desktop
+
+## Power BI Dashboard
+
+The interactive dashboard was developed using Power BI.
+
+[Click here to download the Power BI Dashboard](https://drive.google.com/file/d/1jItrbe6jpiTB3NZ_0L9USvIpCZcQRHm1/view?usp=drive_link)
 
 ## License
 
